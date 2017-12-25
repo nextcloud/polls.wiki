@@ -11,3 +11,4 @@ See the release notes on the [release page](https://github.com/nextcloud/polls/r
 | **0.9** | 12, 13, 14             | **no support**             |
 | **0.8** | 11, 12, 13             | 10                         |
 | **0.7** | **End of Life**        | **End of Life**            |
+| **0.6** | **End of Life**        | **End of Life**            |
