@@ -1,6 +1,6 @@
 Welcome to the polls wiki!
 
-This Nextcloud app is based on [raduvatav's](https://github.com/raduvatav) ownCloud app [poll](https://github.com/raduvatav/polls)
+This Nextcloud app is based on [raduvatav's](https://github.com/raduvatav) ownCloud app [polls](https://github.com/raduvatav/polls)
 
 ## New in Polls
 See the release notes on the [releases page](https://github.com/nextcloud/polls/releases)
