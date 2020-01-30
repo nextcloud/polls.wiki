@@ -8,8 +8,10 @@ See the release notes on the [releases page](https://github.com/nextcloud/polls/
 ## Supported versions
 |        | Supported Nc versions   | Supported oC versions      |
 |:------:|------------------------:|---------------------------:|
-| **0.9** | 14, 15, 16             | **No support**             |
-| **0.8** | 12, 13                 | 10                         |
+| **1.x** | 16, 17, 18             | **No support**             |
+| **0.10**| 15, 16, 17             | **No support**             |
+| **0.9** | **End of Life**        | **No support**             |
+| **0.8** | **End of Life**        | 10                         |
 | **0.7** | **End of Life**        | **End of Life**            |
 | **0.6** | **End of Life**        | **End of Life**            |
 
