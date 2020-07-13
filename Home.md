@@ -6,9 +6,9 @@ This Nextcloud app is based on [raduvatav's](https://github.com/raduvatav) ownCl
 See the release notes on the [releases page](https://github.com/nextcloud/polls/releases)
 
 ## Supported versions
-|        | Supported Nc versions   | Supported oC versions      |
-|:------:|------------------------:|---------------------------:|
-| **1.x** | 16, 17, 18             | **No support**             |
+|         | Supported Nc versions  | Supported oC versions      |
+|:-------:|-----------------------:|---------------------------:|
+| **1.x** | 16, 17, 18, 19         | **No support**             |
 | **0.10**| 15, 16, 17             | **No support**             |
 | **0.9** | **End of Life**        | **No support**             |
 | **0.8** | **End of Life**        | 10                         |
