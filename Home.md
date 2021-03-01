@@ -6,6 +6,9 @@ See the release notes on the [releases page](https://github.com/nextcloud/polls/
 ## Supported versions
 |         | Supported NC versions  |
 |:-------:|-----------------------:|
+| **1.8** | 21                     |
+| **1.8** | 19, 20                 |
+| **1.7** | 19, 20                 |
 | **1.6** | 18, 19, 20             |
 | **1.5** | 17, 18, 19, 20         |
 | **1.4** | 16, 17, 18, 19         |
