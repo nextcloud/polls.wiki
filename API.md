@@ -4,10 +4,11 @@
 This documentation and the API are not final and may contain issues and bugs!
 Details may change!
 
-To act like a authenticated user, use username:password@ prefix in the URL
-Parameters in the body override the URL-parameter
+* To act like a authenticated user, use username:password@ prefix in the URL. 
+* Parameters in the body override the URL-parameter
 
-Base URL for all calls: /index.php/apps/polls
+Base URL for all calls: `/index.php/apps/polls`
+
 Example calls:
 * Gets all comments of poll no. 1
 `https://username:password@nextcloud.local/index.php/apps/polls/api/v1.0/poll/1/comments`
