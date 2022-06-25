@@ -6,6 +6,7 @@ See the release notes on the [releases page](https://github.com/nextcloud/polls/
 ## Supported versions
 |         | Supported NC versions  | PHP versions        |
 |:-------:|-----------------------:|---------------------:
+| **3.7** | 21, 22, 23, 24         | 7.4, 8.0, 8.1       |
 | **3.6** | 21, 22, 23, 24         | 7.4, 8.0, 8.1       |
 | **3.5** | 21, 22, 23, 24         | 7.4, 8.0            |
 | **3.0** | 21, 22, 23             | 7.3, 7.4, 8.0       |
