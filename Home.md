@@ -1,7 +1,7 @@
 Welcome to the polls wiki!
 
 ## New in Polls
-See the release notes on the [releases page](https://github.com/nextcloud/polls/releases)
+See the release notes at the [releases page](https://github.com/nextcloud/polls/releases)
 
 ## Supported versions
 |         | Supported NC versions  | PHP versions        |
