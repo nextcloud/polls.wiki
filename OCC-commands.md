@@ -3,10 +3,12 @@ Note: In any case make sure you have a backup of your database and only use thes
 
 All command require polls to be enabled and are not available after uninstall or while in maintenance mode.
 
-## Indices `polls:index` namespace
+## Indices
+#### Namespace: `polls:index`
 These commands are usually only for analysis or tests. So you should not need them under normal operation mode.
 
-### Remove foreign key constraints `occ polls:index:remove:foreign-key-constraints`
+### Remove foreign key constraints 
+#### Command: `occ polls:index:remove:foreign-key-constraints`
 Note: This is highly **NOT RECOMMENDED**. These indices are responsible for database health and help avoiding orphaned records. The unique indices grant that by removing a poll all depending records from other tables like options and votes are removed from the database as well. 
 So, if you have to remove them, take care, that the indices are regenerated in time. Otherwise you may have to clean your database manually.
 
