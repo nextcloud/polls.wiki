@@ -3,6 +3,22 @@ Note: In any case make sure you have a backup of your database and only use thes
 
 All command require polls to be enabled and are not available after uninstall or while in maintenance mode.
 
+## Overview
+|Command|Description|
+|-|-|
+|`polls:index:remove:foreign-key-constraints`                                 | Remove foreign key constraints |
+|`polls:index:remove:unique-indices`                                          | Remove unique indices          |
+|`polls:index:remove:optional`                                                | Remove optional indices        |
+|`polls:index:create`                                                         | Create essential indices       |
+|`polls:db:clean-migrations`                                                  | Remove migration entries       |
+|`polls:db:reset-watch`                                                       | Refresh watch table            |
+|`polls:db:rebuild`                                                           | Rebuild tables                 |
+|`polls:db:purge`                                                             | Purge Polls                    |
+|`polls:poll:transfer-ownership  <source-user> <target-user>`                 | Transfer ownership             |
+|`polls:share:add [--user USER] [--group GROUP] [--email EMAIL] [--] <id>`    | Invite people                  |
+|`polls:share:remove [--user USER] [--group GROUP] [--email EMAIL] [--] <id>` | Remove share                   |
+
+
 ## Indices
 **Namespace:** `polls:index`
 
@@ -19,7 +35,7 @@ So, if you have to remove them, take care, that the indices are regenerated in t
 
 **Note:** This is highly **NOT RECOMMENDED**. These indices are responsible for database integrity. Besides the unique main key (the entity id) the indices avoid duplication of options, votes and more. Removing this indices may result in a broken application and duplicates ahve to be manually identified and removed, before the indices can get recreated again.
 
-### Optional Indices 
+### Remove Optional Indices 
 **Command:** `occ polls:index:remove:optional`
 
 Optional indices are for a better database performance. Removing them does no harm to the application, but the database has to do full table scans, especially for complex joins, which actually exist. This can result in heavy performance issues.
@@ -108,17 +124,3 @@ occ polls:index:remove:unique-indices
 occ polls:index:remove:optional
 occ polls:index:create
 
-|Command|Description|
-|-|-|
-|`polls:index:remove:foreign-key-constraints`                             | Remove foreign key constraints         |
-|`polls:index:remove:unique-indices`                                      | Remove unique indices         |
-|`polls:index:remove:optional`                                            | Remove optional indices         |
-|`polls:index:create`                                                     | Create essential indices |
-|`polls:db:clean-migrations`                                              | Remove obsolete migrations, which are no more needed         |
-|`polls:db:purge`                                                         | Drop Polls' tables and remove migration and settings records |
-|`polls:db:rebuild`                                                       | Rebuild Polls' database including indices                    |
-| `polls:index:create`                                                         | Create all necessary indices and foreign key constraints     |
-| `polls:index:remove`                                                         | Remove all indices                                           |
-| `polls:poll:transfer-ownership  <source-user> <target-user>`                 | Transfer poll ownership from  <source-user> to <target-user> |
-| `polls:share:add [--user USER] [--group GROUP] [--email EMAIL] [--] <id>`    | Add user/group/email with <id> to shares                     |
-| `polls:share:remove [--user USER] [--group GROUP] [--email EMAIL] [--] <id>` | Remove user/group/email with <id> from shares                |
