@@ -82,6 +82,8 @@ In any situation, where the database seems to be corrupt, this commands checks a
 
 To add the removed optional indices call occ `db:add-missing-indices` after the recreation was finished without error.
 
+**Note:** This will not end in a consistent database when downgrading to a prior major or minor version and new database columns have been added, because no database columns get removed, if not explicitly listed as an orphaned and obsolete column.
+
 ### Purge Polls
 **Command:** `occ polls:db:purge`
 
