@@ -68,7 +68,9 @@ The watch table is for temporarily usage and to watch and report in time changes
 ### Rebuild Tables
 **Command:** `occ polls:db:rebuild`
 
-In any situation, where the database seems to be corrupt, this commands checks and corrects issues of the database. In detail it performs the following actions:
+**Note:** This will not build a consistent database when downgrading to a prior major or minor version and new database columns have been added. No database columns get removed if not explicitly listed as orphaned and obsolete column. In this case you have to remove these columns manually.
+
+In any situation, where the database seems to be corrupt, this command checks and corrects issues of the database. In detail it performs the following actions:
 * Remove all foreign key constraints
 * Remove all unique indices
 * Remove all optional indices
@@ -81,8 +83,6 @@ In any situation, where the database seems to be corrupt, this commands checks a
 * Recreate Foreign key constrains and unique indices
 
 To add the removed optional indices call occ `db:add-missing-indices` after the recreation was finished without error.
-
-**Note:** This will not end in a consistent database when downgrading to a prior major or minor version and new database columns have been added, because no database columns get removed, if not explicitly listed as an orphaned and obsolete column.
 
 ### Purge Polls
 **Command:** `occ polls:db:purge`
