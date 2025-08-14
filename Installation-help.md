@@ -1,17 +1,19 @@
 # Update Issues
-Due to a situation, when Polls gets updated and needs changed classes while updating the migration may fail. This is because Polls relies on its own declarative database definition. On updates a situation can occur where changed classes, which are used while updating get not loaded properly and the old version of these classes are still cached and loaded. This may end in two conditions.
+When Polls gets updated and needs changed classes while updating a situation may occur which lets the migration fail. This is because Polls relies on its own declarative database definitions. On updates a situation now can occur where changed classes, which are used while updating, get not loaded properly and the old version of these classes are still cached and loaded. 
 
-## Migration causes maintenance mode
+This can lead to two states:
+
+## Migration leaves site in maintenance mode
 In this situation Nextcloud refuses any further action and stays in maintenance mode.
 To fix this follow these steps:
 * call `occ app:disable polls`
 * call `occ maintenance:mode --off`
-* call `occ app:enable:polls`
-After that the site should be up again and Polls updated to the latest version. If enabling Polls should cause the maintenance mode again, keep polls disabled and turn off the maintenance mode. Please report that issue [here](https://github.com/nextcloud/polls/issues).
+* call `occ app:enable polls`
+After that the site should be up again and Polls updated to the latest version. If this actions lead to no success end the site ended in maintenance mode again, keep polls disabled and turn off the maintenance mode. Please report that issue [here](https://github.com/nextcloud/polls/issues).
 
 ## Polls stays disabled
 If Polls just did not get enabled and the update terminated with an error message, try to enable it again.
-After that Polls should be updated to the latest version. If enabling Polls is not possible again keep polls disabled and please report that issue [here](https://github.com/nextcloud/polls/issues).
+After that Polls should be updated to the latest version. If Polls resumed back to disabled state again, keep polls disabled and please report that issue [here](https://github.com/nextcloud/polls/issues).
 
 # Installation variants
 ## Install via Git
