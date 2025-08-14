@@ -14,9 +14,28 @@ If Polls just did not get enabled and the update terminated with an error messag
 After that Polls should be updated to the latest version. If enabling Polls is not possible again keep polls disabled and please report that issue [here](https://github.com/nextcloud/polls/issues).
 
 # Installation variants
-Polls can be installed via occ or appstore. Pepending on the installation variant different steps are executed.
+## Install via Git
+If you want to run the latest development version from git source, you need to clone the repo to your apps folder:
+```
+git clone https://github.com/nextcloud/polls.git
+```
+* Install runtime environment with `make setup-build`
+* Compile javascript with `npm run build`
+* call `occ app:enable polls` to enable Polls
 
-## First time install
+* With `make appstore` You can create a distribution build (Find the output in the build directory)
+* Install dev environment with `make setup-dev`
+
+## Install via Appstore
+Got to your apps page (https://nc.foo.com/settings/apps) and search for Polls. Just enable or install the app with the button.
+
+## Install via occ
+Call `occ app:install polls` or `occ app:enable polls`
+
+# Install Paths of Nextcloud
+Depending on the installation variant different steps are executed. (This mainly for self documentation)
+
+## First Time Install
 On the first time installation of Polls Nextcloud excecutes the following steps
 * unexecuted `migration classes` (not listed in the `*_migrations` table) and the
 * `install` repair step.
@@ -34,7 +53,7 @@ On enabling an already installed but disabled Polls without version change Nextc
 * `post-migration` repair steps and the
 * `install` repair step
 
-# Install via file base
+# Install via File Base
 Download the desired version from the [releases page](https://github.com/nextcloud/polls/releases) and extract it to your app folder where common apps reside. After extraction there should be a polls folder containing the Polls app.
 
 If updating this way, make sure the Polls folder gets removed or emptied before. Otherwise side effects can occur while migrating or on run time.
