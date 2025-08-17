@@ -1,4 +1,6 @@
 # Update Issues
+**This should be no issue anymore since v8.3. Anyways this information will stay public until we are sure, no more problems will occur.**
+
 When Polls gets updated and needs changed classes while updating a situation may occur which lets the migration fail. This is because Polls relies on its own declarative database definitions. On updates a situation now can occur where changed classes, which are used while updating, get not loaded properly and the old version of these classes are still cached and loaded. 
 
 This can lead to two states:
@@ -47,6 +49,8 @@ After a version update (changed version attribute in appinfo/info.xml) Nextcloud
 * `pre-migration` repair steps,
 * unexecuted `migration classes` (not listed in the `*_migrations` table) and the
 * `post-migration` repair steps
+
+**Note: since v8.3 Polls does not make usage of the repair steps or install script anymore. Anyways in a later version, they may be reintroduced.**
 
 ### Re-enabling Polls
 On enabling an already installed but disabled Polls without version change Nextcloud executes
