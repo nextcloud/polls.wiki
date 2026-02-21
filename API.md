@@ -95,19 +95,23 @@ send the full or a partial structure
 ### Add/update option (date poll)
 ```json
 {
-	"timestamp": 1589195823,
-    "duration": 1800
+    "timestamp": 1589195823,
+    "duration": 1800,
+    "isoTimestamp": "2026-02-22T23:00:00+00:00",
+    "isoDuration": "P0Y0M1DT0H0M0S"
 }
 ```
 
 ### Keys and values
-| Key            | Type    | description             |
-| -------------- | ------- | ----------------------- |
-| pollOptionText | String  | poll text               |
-| timestamp      | Integer | 10 digit unix timestamp |
-| duration       | Integer | duration in seconds     |
+| Key            | Type    | description                  |
+| -------------- | ------- | ---------------------------- |
+| pollOptionText | String  | poll text                    |
+| timestamp      | Integer | 10 digit unix timestamp      |
+| duration       | Integer | duration in seconds          |
+| isoTimestamp   | String  | ISO 8601 formatted timestamp |
+| isoDuration    | String  | ISO 8601 formatted Interval  |
 
-
+Note: The ISO formats get precedence over the numeric values, if both are set
 
 # Votes
 | Method    | Endpoint                    | Description                  | Return codes       |
