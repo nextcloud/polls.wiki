@@ -111,7 +111,7 @@ send the full or a partial structure
 | isoTimestamp   | String  | ISO 8601 formatted timestamp |
 | isoDuration    | String  | ISO 8601 formatted Interval  |
 
-Note: The ISO formats get precedence over the numeric values, if both are set
+Note: The ISO formats are valid from version v8.7.0 on and get precedence over the numeric values, if both are set
 
 # Votes
 | Method    | Endpoint                    | Description                  | Return codes       |
