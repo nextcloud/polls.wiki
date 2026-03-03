@@ -23,7 +23,7 @@ If you want to run the latest development version from git source, you need to c
 ```
 git clone https://github.com/nextcloud/polls.git
 ```
-* Install runtime environment with `make dev-setup`
+* Install runtime environment with `make setup-build`
 * Compile javascript with `npm run build`
 * call `occ app:enable polls` to enable Polls
 
