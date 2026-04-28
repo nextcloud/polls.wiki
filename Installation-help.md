@@ -1,7 +1,11 @@
+<!--
+  - SPDX-FileCopyrightText: 2026 Nextcloud contributors
+  - SPDX-License-Identifier: AGPL-3.0-or-later
+-->
 # Update Issues
-**This should be no issue anymore since v8.3. Anyways this information will stay public until we are sure, no more problems will occur.**
+**This should be no issue anymore since v8.3.**
 
-When Polls gets updated and needs changed classes while updating a situation may occur which lets the migration fail. This is because Polls relies on its own declarative database definitions. On updates a situation now can occur where changed classes, which are used while updating, get not loaded properly and the old version of these classes are still cached and loaded. 
+When Polls gets updated and needs changed classes while updating a situation may occur which lets the migration fail. This is because Polls relies on its own declarative database definitions. On updates a situation now can occur where changed classes, which are used while updating, get not loaded properly and the old version of these classes are still cached and loaded.
 
 This can lead to two states:
 
@@ -39,25 +43,22 @@ Call `occ app:install polls` or `occ app:enable polls`
 # Install Paths of Nextcloud
 Depending on the installation variant different steps are executed. (This mainly for self documentation)
 
-## First Time Install
-On the first time installation of Polls Nextcloud excecutes the following steps
-* unexecuted `migration classes` (not listed in the `*_migrations` table) and the
-* `install` repair step.
+## Enabling Polls (first install or re-enable)
+Every time the app is enabled — whether for the first time or after being disabled — Nextcloud executes:
+* unexecuted `migration classes` (not listed in the `*_migrations` table)
+* `install` repair steps — none currently registered
 
 ## Version Update
-After a version update (changed version attribute in appinfo/info.xml) Nextcloud executes
-* `pre-migration` repair steps,
-* unexecuted `migration classes` (not listed in the `*_migrations` table) and the
-* `post-migration` repair steps
+After a version update (changed version attribute in appinfo/info.xml) Nextcloud executes:
+* `pre-migration` repair steps (none currently registered)
+* unexecuted `migration classes` (not listed in the `*_migrations` table)
+* `post-migration` repair steps:
+  * **DropOrphanedIndices** — removes obsolete indices from previous versions
+  * **CreateUniqueIndices** — creates or updates unique indices (column-based)
+  * **UpdateHashes** — creates or updates hashes for votes and options
+  * **MigratePublicToOpen** — migrates access values from `public` to `open`
 
-**Note: since v8.3 Polls does not make usage of the repair steps or install script anymore. Anyways in a later version, they may be reintroduced.**
-
-### Re-enabling Polls
-On enabling an already installed but disabled Polls without version change Nextcloud executes
-* `pre-migration` repair steps,
-* unexecuted `migration classes` (not listed in the `*_migrations` table) and the
-* `post-migration` repair steps and the
-* `install` repair step
+Note: `post-migration` repair steps also run when executing `occ maintenance:repair`.
 
 # Install via File Base
 Download the desired version from the [releases page](https://github.com/nextcloud/polls/releases) and extract it to your app folder where common apps reside. After extraction there should be a polls folder containing the Polls app.
