@@ -1,8 +1,10 @@
+# Outdated API documentation
 
-# DRAFT
+**This documentation and the API is outdated, incomplete and has some false information.**
 
-This documentation and the API are not final, out of date and may contain issues and bugs!
-Details may change!
+Use OpenAPI Spec. See [API_v1.0](/nextcloud/polls/wiki/API_v1.0)
+
+______
 
 Find the actual endpoints by looking into the [ApiControllers](https://github.com/nextcloud/polls/tree/main/lib/Controller).
 
