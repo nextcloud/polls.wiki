@@ -4,14 +4,14 @@ Welcome to the polls wiki!
 See the release notes at the [releases page](https://github.com/nextcloud/polls/releases)
 
 ## Supported versions
-|         | Supported NC versions  | PHP versions        |
-|:-------:|-----------------------:|---------------------:
-| **9.0** | 32, 33, 34             | 8.1, 8.2, 8.3, 8.4, 8.5  |
-| **8.6** | 31, 32, 33             | 8.1, 8.2, 8.3, 8.4  |
+|         | Supported NC versions  | PHP versions             |
+|:-------:|-----------------------:|--------------------------:
+| **9.0** | 31, 32, 33, 34, 35     | 8.1, 8.2, 8.3, 8.4, 8.5  |
 
 ## EOL
 |         | Supported NC versions  | PHP versions        |
 |:-------:|-----------------------:|---------------------:
+| **8.6** | 31, 32, 33             | 8.1, 8.2, 8.3, 8.4  |
 | **8.x** | 30, 31                 | 8.1, 8.2, 8.3       |
 | **7.x** | 29, 28, 29, 30, 31     | 8.1, 8.2, 8.3       |
 | **6.x** | 26, 27, 28             |      8.0, 8.1, 8.2  |
