@@ -18,8 +18,9 @@ The generated spec files are located in the root of this repository:
 
 ## Browsing the spec
 
-Use any OpenAPI-compatible viewer, e.g. [Swagger UI](https://swagger.io/tools/swagger-ui/)
-or the [Redoc CLI](https://github.com/Redocly/redoc):
+Use any OpenAPI-compatible viewer, e.g. [Swagger UI](https://swagger.io/tools/swagger-ui/),
+the [OCS API Viewer](https://apps.nextcloud.com/apps/ocs_api_viewer) or
+the [Redoc CLI](https://github.com/Redocly/redoc):
 
 ```bash
 npx @redocly/cli preview-docs openapi.json
